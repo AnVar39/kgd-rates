@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:45:27.441233+00:00",
+ "updated": "2026-11-29T19:59:49.675284+00:00",
  "cbr": {
   "date": "28.11.2026",
   "all": [
@@ -754,13 +754,13 @@
   }
  ],
  "errors": [
-  "rshb: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/rshb/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x771268a2f050>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))",
-  "intesa: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/intesa/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x771268a2ec30>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))",
-  "energotransbank: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/energotransbank/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x771268a2e540>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))",
-  "transcapitalbank: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/transcapitalbank/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x771268a2de20>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))",
-  "sberbank: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/sberbank/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x771268a587d0>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))",
-  "psb: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/psb/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x771268a58cb0>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))",
-  "raiffeisen: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/raiffeisen/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x771268a2ee40>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))"
+  "rshb: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/rshb/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x754b9ec3ad20>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))",
+  "intesa: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/intesa/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x754b9ec3bcb0>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))",
+  "energotransbank: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/energotransbank/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x754b9ec3b290>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))",
+  "transcapitalbank: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/transcapitalbank/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x754b9ec3bda0>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))",
+  "sberbank: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/sberbank/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x754b9ec68980>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))",
+  "psb: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/psb/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x754b9ec69280>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))",
+  "raiffeisen: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/raiffeisen/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x754b9ec3b7a0>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))"
  ],
- "banks_updated": "2026-11-29T19:45:27.441233+00:00"
+ "banks_updated": "2026-11-29T19:59:49.675284+00:00"
 }
