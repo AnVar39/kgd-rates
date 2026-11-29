@@ -184,6 +184,7 @@ jobs:
         with:
           name: kgd-rates-apk
           path: kgd-rates.apk
+          retention-days: 1
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: apk-latest
