@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:14:12.630857+00:00",
+ "updated": "2026-11-30T01:47:43.634680+00:00",
  "cbr": {
   "date": "28.11.2026",
   "all": [
@@ -392,6 +392,30 @@
    }
   },
   {
+   "name": "Банк Интеза",
+   "branches": [
+    {
+     "address": "г. Калининград, ул. Сержанта Колоскова, д. 4а",
+     "USD": {
+      "buy": 75.5,
+      "sell": 84.25
+     },
+     "EUR": {
+      "buy": 86.5,
+      "sell": 93.0
+     }
+    }
+   ],
+   "USD": {
+    "buy": 75.5,
+    "sell": 84.25
+   },
+   "EUR": {
+    "buy": 86.5,
+    "sell": 93.0
+   }
+  },
+  {
    "name": "ВТБ",
    "branches": [
     {
@@ -721,27 +745,143 @@
    }
   },
   {
+   "name": "Райффайзенбанк",
+   "branches": [
+    {
+     "address": "г. Калининград, ул. Театральная, д. 30",
+     "USD": {
+      "buy": 76.8,
+      "sell": 94.4
+     },
+     "EUR": {
+      "buy": 80.5,
+      "sell": 101.6
+     }
+    }
+   ],
+   "USD": {
+    "buy": 76.8,
+    "sell": 94.4
+   },
+   "EUR": {
+    "buy": 80.5,
+    "sell": 101.6
+   }
+  },
+  {
+   "name": "Россельхозбанк",
+   "branches": [
+    {
+     "address": "г. Калининград, ул. Гостиная, д. 3",
+     "USD": {
+      "buy": 78.75,
+      "sell": 84.56
+     },
+     "EUR": {
+      "buy": 88.0,
+      "sell": 93.7
+     }
+    },
+    {
+     "address": "г. Калининград, ул. Интернациональная, д. 27а",
+     "USD": {
+      "buy": 78.75,
+      "sell": 84.56
+     },
+     "EUR": {
+      "buy": 88.0,
+      "sell": 93.7
+     }
+    },
+    {
+     "address": "г. Калининград, ул. Нарвская, д. 112",
+     "USD": {
+      "buy": 78.75,
+      "sell": 84.56
+     },
+     "EUR": {
+      "buy": 88.0,
+      "sell": 93.7
+     }
+    },
+    {
+     "address": "Россия, Калининград, ул. Литовский Вал, 2",
+     "USD": {
+      "buy": 78.75,
+      "sell": 84.56
+     },
+     "EUR": {
+      "buy": 88.0,
+      "sell": 93.7
+     }
+    }
+   ],
+   "USD": {
+    "buy": 78.75,
+    "sell": 84.56
+   },
+   "EUR": {
+    "buy": 88.0,
+    "sell": 93.7
+   }
+  },
+  {
+   "name": "Сбербанк",
+   "branches": [
+    {
+     "address": "г. Калининград, просп. Советский, 2а",
+     "USD": {
+      "buy": 79.8,
+      "sell": 85.2
+     },
+     "EUR": {
+      "buy": 89.7,
+      "sell": 95.2
+     }
+    },
+    {
+     "address": "г. Калининград, ул. Александра Невского, 50-52А",
+     "USD": {
+      "buy": 79.1,
+      "sell": 86.8
+     },
+     "EUR": {
+      "buy": 88.0,
+      "sell": 96.1
+     }
+    }
+   ],
+   "USD": {
+    "buy": 79.8,
+    "sell": 85.2
+   },
+   "EUR": {
+    "buy": 89.7,
+    "sell": 95.2
+   }
+  },
+  {
    "name": "Совкомбанк",
    "branches": [
     {
      "address": "г. Калининград, просп. Ленинский, д. 103—109",
      "USD": {
-      "buy": 81.8,
-      "sell": 83.5
+      "buy": 82.55,
+      "sell": 83.45
      },
      "EUR": {
-      "buy": 90.15,
-      "sell": 93.15
+      "buy": 91.65,
+      "sell": 92.85
      }
     }
    ],
    "USD": {
-    "buy": 81.8,
-    "sell": 83.5
+    "buy": 82.55,
+    "sell": 83.45
    },
    "EUR": {
-    "buy": 90.15,
-    "sell": 93.15
+    "buy": 91.65,
+    "sell": 92.85
    }
   },
   {
@@ -751,16 +891,122 @@
     "buy": 80.55,
     "sell": 87.9
    }
+  },
+  {
+   "name": "ТрансКапиталБанк",
+   "branches": [
+    {
+     "address": "г. Калининград, просп. Мира, д. 72—72а",
+     "USD": {
+      "buy": 81.5,
+      "sell": 83.0
+     },
+     "EUR": {
+      "buy": 90.5,
+      "sell": 92.5
+     }
+    }
+   ],
+   "USD": {
+    "buy": 81.5,
+    "sell": 83.0
+   },
+   "EUR": {
+    "buy": 90.5,
+    "sell": 92.5
+   }
+  },
+  {
+   "name": "Энерготрансбанк",
+   "branches": [
+    {
+     "address": "г. Калининград, ул. Генерала Челнокова, д. 18 Б",
+     "USD": {
+      "buy": 81.5,
+      "sell": 84.1
+     },
+     "EUR": {
+      "buy": 91.0,
+      "sell": 92.0
+     }
+    },
+    {
+     "address": "г. Калининград, ул. Клиническая, д. 83а",
+     "USD": {
+      "buy": 81.5,
+      "sell": 84.1
+     },
+     "EUR": {
+      "buy": 91.0,
+      "sell": 92.0
+     }
+    },
+    {
+     "address": "г. Калининград, пл. Калинина, д. 11—15",
+     "USD": {
+      "buy": 81.5,
+      "sell": 84.1
+     },
+     "EUR": {
+      "buy": 91.0,
+      "sell": 92.0
+     }
+    },
+    {
+     "address": "г. Калининград, ул. Громовой, д. 30",
+     "USD": {
+      "buy": 81.5,
+      "sell": 84.1
+     },
+     "EUR": {
+      "buy": 91.0,
+      "sell": 92.0
+     }
+    },
+    {
+     "address": "г. Калининград, ул. Черняховского, д. 1-3-5",
+     "USD": {
+      "buy": 81.5,
+      "sell": 84.1
+     },
+     "EUR": {
+      "buy": 91.0,
+      "sell": 92.0
+     }
+    },
+    {
+     "address": "г. Калининград, ул. Профессора Баранова, д. 1",
+     "USD": {
+      "buy": 81.5,
+      "sell": 84.1
+     },
+     "EUR": {
+      "buy": 91.0,
+      "sell": 92.0
+     }
+    },
+    {
+     "address": "г. Калининград, ул. Черняховского, д. 15",
+     "USD": {
+      "buy": 81.5,
+      "sell": 84.1
+     },
+     "EUR": {
+      "buy": 91.0,
+      "sell": 92.0
+     }
+    }
+   ],
+   "USD": {
+    "buy": 81.5,
+    "sell": 84.1
+   },
+   "EUR": {
+    "buy": 91.0,
+    "sell": 92.0
+   }
   }
  ],
- "errors": [
-  "rshb: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/rshb/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x71a7f9932870>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))",
-  "intesa: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/intesa/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x71a7f9932420>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))",
-  "energotransbank: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/energotransbank/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x71a7f99339e0>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))",
-  "transcapitalbank: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/transcapitalbank/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x71a7f9932ab0>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))",
-  "sberbank: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/sberbank/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x71a7f995df40>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))",
-  "psb: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/psb/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x71a7f995d4f0>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))",
-  "raiffeisen: HTTPSConnectionPool(host='ru.myfin.by', port=443): Max retries exceeded with url: /bank/raiffeisen/currency/kaliningrad (Caused by ConnectTimeoutError(<HTTPSConnection(host='ru.myfin.by', port=443) at 0x71a7f99324b0>, 'Connection to ru.myfin.by timed out. (connect timeout=30)'))"
- ],
- "banks_updated": "2026-11-29T20:14:12.630857+00:00"
+ "errors": [],
+ "banks_updated": "2026-11-30T01:47:43.634680+00:00"
 }
