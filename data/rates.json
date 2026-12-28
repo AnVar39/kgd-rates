@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:14:36.399516+00:00",
+ "updated": "2026-12-28T09:25:06.493315+00:00",
  "cbr": {
   "date": "26.12.2026",
   "all": [
@@ -756,26 +756,6 @@
    }
   },
   {
-   "name": "Райффайзенбанк",
-   "branches": [
-    {
-     "address": "г. Калининград, ул. Театральная, д. 30",
-     "USD": {
-      "buy": 76.9,
-      "sell": 94.5
-     },
-     "EUR": {
-      "buy": 78.8,
-      "sell": 99.4
-     }
-    }
-   ],
-   "EUR": {
-    "buy": 78.8,
-    "sell": 99.4
-   }
-  },
-  {
    "name": "Россельхозбанк",
    "branches": [
     {
@@ -1014,6 +994,8 @@
    }
   }
  ],
- "errors": [],
- "banks_updated": "2026-12-28T09:14:36.399516+00:00"
+ "errors": [
+  "raiffeisen: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ ],
+ "banks_updated": "2026-12-28T09:25:06.493315+00:00"
 }
